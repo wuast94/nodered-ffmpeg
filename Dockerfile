@@ -1,5 +1,5 @@
 # Use a specific version of the Node-RED base image
-FROM nodered/node-red:5.0.11
+FROM nodered/node-red:5.0.12
 
 # Switch to root to install additional packages
 USER root
